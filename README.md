@@ -1,3 +1,8 @@
 # CatatanKu — Rilis Resmi (Android)
 
-Repositori publik ini menampung berkas rilis APK CatatanKu dan metadata `versi.json` untuk pembaruan langsung dari dalam aplikasi.
+Repositori publik ini menampung berkas rilis resmi **CatatanKu Dwibahasa** untuk Android (ramah pembaca layar, dengan mesin FFmpeg dan 7zz tertanam).
+
+## Unduhan Terbaru
+- **Android (APK terbaru):** https://github.com/fauzan-blip/catatanku-releases/releases/latest/download/CatatanKu.apk
+- **Halaman Rilis & Daftar Perubahan:** https://github.com/fauzan-blip/catatanku-releases/releases/latest
+- **Manifest Pembaruan (`versi.json`):** https://raw.githubusercontent.com/fauzan-blip/catatanku-releases/HEAD/versi.json
