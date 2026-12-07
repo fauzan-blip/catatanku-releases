@@ -1,27 +1,23 @@
 {
   "format": 1,
-  "versionName": "2.13.0",
-  "versionCode": 19,
-  "tag": "v2.13.0-k19",
-  "apk": "CatatanKu-2.13.0-k19.apk",
-  "apkUrl": "https://github.com/fauzan-blip/catatanku-releases/releases/download/v2.13.0-k19/CatatanKu-2.13.0-k19.apk",
-  "size": 46725534,
-  "sha256": "8caa9643f8618fccabc6753ebb7992d822831998f76cf322883d01bca975b141",
+  "versionName": "2.14.0",
+  "versionCode": 20,
+  "tag": "v2.14.0-k20",
+  "apk": "CatatanKu-2.14.0-k20.apk",
+  "apkUrl": "https://github.com/fauzan-blip/catatanku-releases/releases/download/v2.14.0-k20/CatatanKu-2.14.0-k20.apk",
+  "size": 46733726,
+  "sha256": "eb57f69cccef56eed97ada6d8131678422f0c0ff8322c63fa024c7fa55336985",
   "date": "2026-12-07",
   "perubahan": {
     "id": [
-      "Menetapkan arsitektur 2 repositori: kode privat di fauzan-blip/catatanku dengan build otomatis GitHub Actions dan rilis publik di fauzan-blip/catatanku-releases.",
-      "Menegaskan alur updater berbasis versi.json: membandingkan versionCode, menampilkan daftar perubahan, lalu menawarkan pembaruan tanpa memaksa.",
-      "Memastikan tombol Periksa pembaruan tersedia di Tentang aplikasi dan pemeriksaan dapat dimulai secara manual.",
-      "Memperbarui dokumentasi pengembang, keamanan token (.agent/), format versi.json, dan prosedur penerbitan rilis cloud.",
-      "Mempertahankan dukungan membuka berkas .txt dan .md dari pengelola berkas serta menerima teks/berkas melalui menu Bagikan aplikasi lain."
+      "Menambahkan halaman Panduan lengkap di menu Opsi lainnya (sejajar dengan Tentang) dalam format dokumen rapi dengan heading ramah pembaca layar yang menjelaskan seluruh fitur CatatanKu.",
+      "Memastikan layar otomatis menggulir ke bagian atas saat membuka halaman baru termasuk Panduan.",
+      "Menerbitkan pembaruan perdana melalui alur 2 repositori otomatis (build cloud GitHub Actions ke fauzan-blip/catatanku-releases) untuk pembaruan langsung dari dalam aplikasi."
     ],
     "en": [
-      "Set up a 2-repository pipeline: private source repo fauzan-blip/catatanku with automated GitHub Actions builds and public release repo fauzan-blip/catatanku-releases.",
-      "Document the version.json updater flow: compare versionCode, show release notes, and offer an optional update.",
-      "Keep the Check for updates action available in About and allow manual checks.",
-      "Update developer documentation, token security guidance (.agent/), version.json format, and cloud release publishing steps.",
-      "Preserve opening .txt and .md files from file managers and receiving text/files through other apps' Share menu."
+      "Add a complete Guide page in More options (alongside About) formatted like a clean document with screen-reader headings covering all CatatanKu features.",
+      "Automatically scroll to the top when opening a new screen including the Guide.",
+      "Publish the first automated 2-repository cloud release (GitHub Actions to fauzan-blip/catatanku-releases) for direct in-app updates."
     ]
   }
 }
