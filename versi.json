@@ -1,23 +1,23 @@
 {
   "format": 1,
-  "versionName": "2.15.0",
-  "versionCode": 21,
-  "tag": "v2.15.0-k21",
-  "apk": "CatatanKu-2.15.0-k21.apk",
-  "apkUrl": "https://github.com/fauzan-blip/catatanku-releases/releases/download/v2.15.0-k21/CatatanKu-2.15.0-k21.apk",
+  "versionName": "2.16.0",
+  "versionCode": 22,
+  "tag": "v2.16.0-k22",
+  "apk": "CatatanKu-2.16.0-k22.apk",
+  "apkUrl": "https://github.com/fauzan-blip/catatanku-releases/releases/download/v2.16.0-k22/CatatanKu-2.16.0-k22.apk",
   "size": 46737822,
-  "sha256": "2a07a339ea6b7504409dd050434c833623566d4f170e0b14b13175c9aa0dfc18",
+  "sha256": "0b8f6ba1c36a651200ac3acad26b65d0de654c6119f1a9e213ee866a82439faa",
   "date": "2026-12-08",
   "perubahan": {
     "id": [
-      "Membagi Panduan menjadi lima kelompok topik yang dapat dibuka agar isi tidak menumpuk.",
-      "Menampilkan satu bantuan yang dipilih pada satu waktu, dengan heading yang tetap ramah pembaca layar.",
-      "Menambahkan tombol Sebelumnya, Berikutnya, dan Tutup bantuan untuk berpindah topik."
+      "Menampilkan 12 tombol topik bantuan secara langsung tanpa pengelompokan.",
+      "Saat memilih topik, hanya isi bantuan tersebut yang ditampilkan.",
+      "Menyediakan tombol Kembali ke daftar dan Tutup bantuan; tombol Kembali perangkat juga kembali ke daftar topik."
     ],
     "en": [
-      "Organize the Guide into five expandable topic groups to keep the content easy to browse.",
-      "Display one selected help topic at a time while preserving screen-reader-friendly headings.",
-      "Add Previous, Next, and Close help buttons for topic navigation."
+      "Display all 12 help topic buttons directly, without groups.",
+      "Show only the selected help topic.",
+      "Provide Back to list and Close help buttons; the device Back button also returns to the topic list."
     ]
   }
 }
