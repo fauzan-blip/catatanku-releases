@@ -1,23 +1,23 @@
 {
   "format": 1,
-  "versionName": "2.14.0",
-  "versionCode": 20,
-  "tag": "v2.14.0-k20",
-  "apk": "CatatanKu-2.14.0-k20.apk",
-  "apkUrl": "https://github.com/fauzan-blip/catatanku-releases/releases/download/v2.14.0-k20/CatatanKu-2.14.0-k20.apk",
-  "size": 46733726,
-  "sha256": "eb57f69cccef56eed97ada6d8131678422f0c0ff8322c63fa024c7fa55336985",
-  "date": "2026-12-07",
+  "versionName": "2.15.0",
+  "versionCode": 21,
+  "tag": "v2.15.0-k21",
+  "apk": "CatatanKu-2.15.0-k21.apk",
+  "apkUrl": "https://github.com/fauzan-blip/catatanku-releases/releases/download/v2.15.0-k21/CatatanKu-2.15.0-k21.apk",
+  "size": 46737822,
+  "sha256": "2a07a339ea6b7504409dd050434c833623566d4f170e0b14b13175c9aa0dfc18",
+  "date": "2026-12-08",
   "perubahan": {
     "id": [
-      "Menambahkan halaman Panduan lengkap di menu Opsi lainnya (sejajar dengan Tentang) dalam format dokumen rapi dengan heading ramah pembaca layar yang menjelaskan seluruh fitur CatatanKu.",
-      "Memastikan layar otomatis menggulir ke bagian atas saat membuka halaman baru termasuk Panduan.",
-      "Menerbitkan pembaruan perdana melalui alur 2 repositori otomatis (build cloud GitHub Actions ke fauzan-blip/catatanku-releases) untuk pembaruan langsung dari dalam aplikasi."
+      "Membagi Panduan menjadi lima kelompok topik yang dapat dibuka agar isi tidak menumpuk.",
+      "Menampilkan satu bantuan yang dipilih pada satu waktu, dengan heading yang tetap ramah pembaca layar.",
+      "Menambahkan tombol Sebelumnya, Berikutnya, dan Tutup bantuan untuk berpindah topik."
     ],
     "en": [
-      "Add a complete Guide page in More options (alongside About) formatted like a clean document with screen-reader headings covering all CatatanKu features.",
-      "Automatically scroll to the top when opening a new screen including the Guide.",
-      "Publish the first automated 2-repository cloud release (GitHub Actions to fauzan-blip/catatanku-releases) for direct in-app updates."
+      "Organize the Guide into five expandable topic groups to keep the content easy to browse.",
+      "Display one selected help topic at a time while preserving screen-reader-friendly headings.",
+      "Add Previous, Next, and Close help buttons for topic navigation."
     ]
   }
 }
