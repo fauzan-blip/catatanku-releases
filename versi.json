@@ -1,23 +1,25 @@
 {
   "format": 1,
-  "versionName": "2.16.0",
-  "versionCode": 22,
-  "tag": "v2.16.0-k22",
-  "apk": "CatatanKu-2.16.0-k22.apk",
-  "apkUrl": "https://github.com/fauzan-blip/catatanku-releases/releases/download/v2.16.0-k22/CatatanKu-2.16.0-k22.apk",
-  "size": 46737822,
-  "sha256": "0b8f6ba1c36a651200ac3acad26b65d0de654c6119f1a9e213ee866a82439faa",
-  "date": "2026-12-08",
+  "versionName": "2.16.1",
+  "versionCode": 23,
+  "tag": "v2.16.1-k23",
+  "apk": "CatatanKu-2.16.1-k23.apk",
+  "apkUrl": "https://github.com/fauzan-blip/catatanku-releases/releases/download/v2.16.1-k23/CatatanKu-2.16.1-k23.apk",
+  "size": 46746014,
+  "sha256": "88086a4c1aa2dcd6e8239bb4227175177ab2a5f2da41b4f5815f21eb00800025",
+  "date": "2026-12-09",
   "perubahan": {
     "id": [
-      "Menampilkan 12 tombol topik bantuan secara langsung tanpa pengelompokan.",
-      "Saat memilih topik, hanya isi bantuan tersebut yang ditampilkan.",
-      "Menyediakan tombol Kembali ke daftar dan Tutup bantuan; tombol Kembali perangkat juga kembali ke daftar topik."
+      "Pengaturan kini dibagi ke tujuh tab kategori agar pilihan lebih mudah ditemukan.",
+      "Berkas yang dibuka atau dibagikan dari aplikasi lain dapat diarahkan ke tindakan sesuai formatnya.",
+      "Dokumen teks dapat dibaca per halaman, diedit, dan disimpan sebagai salinan atau catatan CatatanKu.",
+      "PDF dapat dibaca per halaman dalam mode baca saja. Excel (.xlsx) dan PowerPoint (.pptx) dibuka melalui editor masing-masing."
     ],
     "en": [
-      "Display all 12 help topic buttons directly, without groups.",
-      "Show only the selected help topic.",
-      "Provide Back to list and Close help buttons; the device Back button also returns to the topic list."
+      "Settings are now divided into seven category tabs to make options easier to find.",
+      "Files opened or shared from other apps can be routed to actions based on their format.",
+      "Text documents can be read page by page, edited, and saved as a copy or a CatatanKu note.",
+      "PDF files can be read page by page in read-only mode. Excel (.xlsx) and PowerPoint (.pptx) open in their respective editors."
     ]
   }
 }
