@@ -1,6 +1,6 @@
 # CatatanKu — Rilis Resmi (Android)
 
-Repositori publik ini menampung berkas rilis resmi **CatatanKu Dwibahasa** untuk Android (ramah pembaca layar, dengan mesin FFmpeg dan 7zz tertanam).
+Repositori publik ini menampung berkas rilis resmi **CatatanKu** untuk Android dalam bahasa Indonesia, Inggris, dan Arab (ramah pembaca layar, dengan mesin FFmpeg dan 7zz tertanam).
 
 ## Unduhan Terbaru
 - **Android (APK terbaru):** https://github.com/fauzan-blip/catatanku-releases/releases/latest/download/CatatanKu.apk

@@ -1,25 +1,28 @@
 {
   "format": 1,
-  "versionName": "2.16.1",
-  "versionCode": 23,
-  "tag": "v2.16.1-k23",
-  "apk": "CatatanKu-2.16.1-k23.apk",
-  "apkUrl": "https://github.com/fauzan-blip/catatanku-releases/releases/download/v2.16.1-k23/CatatanKu-2.16.1-k23.apk",
-  "size": 46746014,
-  "sha256": "88086a4c1aa2dcd6e8239bb4227175177ab2a5f2da41b4f5815f21eb00800025",
-  "date": "2026-12-09",
+  "versionName": "2.17.0",
+  "versionCode": 24,
+  "tag": "v2.17.0-k24",
+  "apk": "CatatanKu-2.17.0-k24.apk",
+  "apkUrl": "https://github.com/fauzan-blip/catatanku-releases/releases/download/v2.17.0-k24/CatatanKu-2.17.0-k24.apk",
+  "size": 46782878,
+  "sha256": "3062513d5cf01aae51978b9e82399898e2d6d5cb1fbddc97cc0c5f0dbb12b5b7",
+  "date": "2026-12-10",
   "perubahan": {
     "id": [
-      "Pengaturan kini dibagi ke tujuh tab kategori agar pilihan lebih mudah ditemukan.",
-      "Berkas yang dibuka atau dibagikan dari aplikasi lain dapat diarahkan ke tindakan sesuai formatnya.",
-      "Dokumen teks dapat dibaca per halaman, diedit, dan disimpan sebagai salinan atau catatan CatatanKu.",
-      "PDF dapat dibaca per halaman dalam mode baca saja. Excel (.xlsx) dan PowerPoint (.pptx) dibuka melalui editor masing-masing."
+      "Bahasa aplikasi kini dapat mengikuti bahasa sistem perangkat secara otomatis. Indonesia, Inggris, dan Arab didukung; bahasa lain memakai Inggris sebagai fallback.",
+      "Antarmuka dan panduan pengguna kini tersedia dalam bahasa Arab, termasuk tata letak kanan ke kiri.",
+      "Tabel Excel tetap ditampilkan kiri ke kanan agar urutan kolom tidak berubah."
     ],
     "en": [
-      "Settings are now divided into seven category tabs to make options easier to find.",
-      "Files opened or shared from other apps can be routed to actions based on their format.",
-      "Text documents can be read page by page, edited, and saved as a copy or a CatatanKu note.",
-      "PDF files can be read page by page in read-only mode. Excel (.xlsx) and PowerPoint (.pptx) open in their respective editors."
+      "The app can now follow the device system language automatically. Indonesian, English, and Arabic are supported; other languages fall back to English.",
+      "The interface and user guide are now available in Arabic, including right-to-left layout.",
+      "Excel tables remain left-to-right so column order does not change."
+    ],
+    "ar": [
+      "يمكن للتطبيق الآن اتباع لغة نظام الجهاز تلقائيًا، مع دعم الإندونيسية والإنجليزية واستخدام الإنجليزية للغات الأخرى.",
+      "أصبحت الواجهة ودليل المستخدم متاحين باللغة العربية، بما في ذلك تخطيط من اليمين إلى اليسار.",
+      "تظل جداول Excel معروضة من اليسار إلى اليمين حتى لا يتغير ترتيب الأعمدة."
     ]
   }
 }
